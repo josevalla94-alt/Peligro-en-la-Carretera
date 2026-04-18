@@ -1,0 +1,10 @@
+JOSEDIAZ,30
+JOSE,20
+Josesinho,20
+jose,20
+RR,15
+RRR,15
+Jugador,10
+r,10
+Diaz123,5
+Jugador,0
